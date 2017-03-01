@@ -10,7 +10,7 @@ Welcome to the Endless-Running wiki!
 
 # Boss fight : after a while running 
 
-Achievement:
+# Achievement:
 Beginning:
 Spawn only snowball power ups
 
