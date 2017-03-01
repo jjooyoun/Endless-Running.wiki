@@ -18,8 +18,27 @@ Only swiping
 
 Collect 10 snowballs to level up
 
+Teach player how to swipe and collect snowballs
+
 Level 2:
 Spawn snowballs, walkers
+
 Only swiping
+
+Teach player how to destroy walkers
+
 Destroy 10 walkers to level up
+
+Level 3:
+Spawn snowballs, walkers
+
+Swipe, shake shrink
+
+Teach player how to shake shrink
+
+Shake shrink 10 times to level up
+
+
+
+
 
