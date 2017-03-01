@@ -11,6 +11,13 @@ Welcome to the Endless-Running wiki!
 # Boss fight : after a while running 
 
 # Achievement:
-Beginning:
-Spawn only snowball power ups
+Level 1:
+Spawn only snowballs
+Only swiping
+Collect 10 snowballs to level up
+
+Level 2:
+Spawn snowballs, walkers
+Only swiping
+Destroy 10 walkers to level up
 
