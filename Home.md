@@ -41,6 +41,53 @@ Teach player how to shake shrink
 Shake shrink 10 times to level up
 
 
+**Level 4:**
+Spawn snowballs, walkers, gates
+
+Swipe, shake shrink
+
+Teach player how to pass through gate via shake shrink
+
+Pass through 10 gates to level up
+
+**Level 5:**
+Spawn snowballs, walkers, gates
+
+Swipe, shake shrink
+
+Teach player how to jump
+
+Jump 5 times to level up
+
+
+**Level 6:**
+Spawn snowballs, walkers, gates, barriers
+
+Swipe, shake shrink, jump
+
+Teach player how to jump over barriers
+
+Jump over 10 barriers to level up
+
+**Level 7:**
+Spawn snowballs, walkers, gates, barriers, shield
+
+Swipe, shake shrink, jump
+
+Teach player how to use shield
+
+Collect 2 shields to level up
+
+**Level 8:**
+Spawn snowballs, walkers, gates, barriers, shield, accelerometer power up
+
+Swipe, shake shrink, jump, accelerometer
+
+Teach player how to use accelerometer power up
+
+
+
+
 
 
 
