@@ -9,3 +9,8 @@ Welcome to the Endless-Running wiki!
 # Samurai : http://gamepipe.usc.edu/oad/media/620/Samurai_Helmet_fbx.zip
 
 # Boss fight : after a while running 
+
+Achievement:
+Beginning:
+Spawn only snowball power ups
+
