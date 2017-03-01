@@ -13,7 +13,9 @@ Welcome to the Endless-Running wiki!
 # Achievement:
 Level 1:
 Spawn only snowballs
+
 Only swiping
+
 Collect 10 snowballs to level up
 
 Level 2:
