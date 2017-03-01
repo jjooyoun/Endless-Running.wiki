@@ -2,7 +2,8 @@ Welcome to the Endless-Running wiki!
 
 #Use samurai warrior for enemy
 
-# Achievement:
+# Achievement: 
+## Ice climber : http://gamepipe.usc.edu/oad/media/1357/Ice_Climber_Nana_fbx.zip
 
 # Samurai : http://gamepipe.usc.edu/oad/media/620/Samurai_Helmet_fbx.zip
 
