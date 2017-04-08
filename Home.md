@@ -1,5 +1,5 @@
-CSV Parser:
--1: Empty Space
+CSV Parser:  
+-1: Empty Space  
 0: PowerUp
 1: Gate, goes to mini game 
    (Please only no more than 2 per level)
