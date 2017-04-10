@@ -10,3 +10,9 @@ CSV Parser:
 7: Trump Boss   (Only to be used for boss level)  
 
 
+# SETTING explanation (sort-of)
+
+Digest this ( excuse me for my lame photoshop skills )
+
+
+
