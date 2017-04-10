@@ -12,7 +12,7 @@ CSV Parser:
 
 # 'SETTING' explanation (sort-of)
 
-Digest this ( excuse me for my lame photoshop skills ). Image from 1998 era. Just link me.
+Digest this ( excuse me for my lame photoshop[GIMP - dont have em $$$] skills ). Image from 1998 era. Just link me.
 
 [[https://raw.githubusercontent.com/jjooyoun/Endless-Running/62e17b5ec99b9a800e46af04fef39ee97a559c2e/Assets/Resources/Wiki/setting.png]]
 
