@@ -32,11 +32,15 @@ What's the deal with Event? I think it declutters codes. Think of this like this
 
 (Right. 'coz I have elephant memory)
 
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/elephant_memory.gif)
 
+(The Protector. Abt Thai guy infiltrates elephant trafficking site to find his abducted elephant )
 
 Here are couple events we have so far. I'm tired. Tmr. Think picture pretty self descriptive.
 
-Note: To Register for event callback : EventManager.Instance.Event.AddListener(Function). Function must met with the Event signature.
+Note: To Register for event callback : **EventManager.Instance.Event.AddListener(Function)**. Function must met with the Event signature.
+
+**--Collision Event**
 
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/entPowerUpCollisionEvent.PNG)
 
@@ -46,11 +50,15 @@ Note: To Register for event callback : EventManager.Instance.Event.AddListener(F
 
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/flashAndLoseLive.PNG)
 
+**--Achievement Event**
+
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/levelXAchievementEvent.PNG)
 
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/levelXAchievementEvent.PNG)
 
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/InputEvent.PNG)
+
+**--End Game Event**
 
 ![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/SpawningNumEvent.PNG)
 
