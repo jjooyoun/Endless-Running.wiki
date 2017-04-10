@@ -25,6 +25,28 @@ For ppl who have been thru 9x era(piratees who lack the extravagances of the MSE
 
 **[+]Setting**: This is the object that holds and modify our GameSetting at runtime. To Test your setting straight from Running Scene, Drag your setting into **[Default Game Setting]** and click run.
 
+# Event -- 'Knock knock' who's there?
+
+What's the deal with Event? I think it declutters codes. Think of this like this instead of having reference to other codes, you remind the system to call you back at the right moment. Here are couple events we have so far. I'm tired. Tmr. Think picture pretty self descriptive.
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/entPowerUpCollisionEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/entObstacleCollisionEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/entEnemyCollision.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/flashAndLoseLive.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/levelXAchievementEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/levelXAchievementEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/InputEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/SpawningNumEvent.PNG)
+
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/LevelFinishedEvent.PNG)
+
 
 
 
