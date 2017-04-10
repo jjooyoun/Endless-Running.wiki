@@ -27,7 +27,14 @@ For ppl who have been thru 9x era(piratees who lack the extravagances of the MSE
 
 # Event -- 'Knock knock' who's there?
 
-What's the deal with Event? I think it declutters codes. Think of this like this instead of having reference to other codes, you remind the system to call you back at the right moment. Here are couple events we have so far. I'm tired. Tmr. Think picture pretty self descriptive.
+What's the deal with Event? I think it declutters codes. Think of this like this instead of having reference to other codes, you remind the system to call you back at the right moment. Instead of keep checking : "Hey. Is class at 2pm? Are we going to have an A?" you do : "Hey, Call me at 2:30pm reminding me to go to class" 
+![](https://raw.githubusercontent.com/jjooyoun/Endless-Running/master/Assets/Resources/Wiki/remindme.gif)
+
+(Right. 'coz I have elephant memory)
+
+
+
+Here are couple events we have so far. I'm tired. Tmr. Think picture pretty self descriptive.
 
 Note: To Register for event callback : EventManager.Instance.Event.AddListener(Function). Function must met with the Event signature.
 
